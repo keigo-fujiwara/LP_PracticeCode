@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>01 Hamburger Menu</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">LP Practice</a>
+      <button class="hamburger" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="global-nav" class="nav">
+        <ul class="nav-list">
+          <li><a href="#about">サービス紹介</a></li>
+          <li><a href="#reason">選ばれる理由</a></li>
+          <li><a href="#voice">お客様の声</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <p class="eyebrow">JavaScript Exercise 01</p>
+          <h1>ハンバーガーメニューを実装しよう</h1>
+          <p>スマホ表示でよく使う開閉メニューを、class の付け外しで実装する演習です。</p>
+          <a href="#contact" class="primary-button">無料相談はこちら</a>
+        </div>
+        <div class="hero-card">
+          <h2>確認ポイント</h2>
+          <ul>
+            <li>ボタンを押すとメニューが開く</li>
+            <li>もう一度押すと閉じる</li>
+            <li>開閉に応じて見た目も切り替わる</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="content-section">
+      <div class="container">
+        <h2>サービス紹介</h2>
+        <p>LP制作でよくあるスマホナビゲーションを想定したシンプルなレイアウトです。</p>
+      </div>
+    </section>
+
+    <section id="reason" class="content-section alt-bg">
+      <div class="container">
+        <h2>選ばれる理由</h2>
+        <div class="grid">
+          <article class="card">分かりやすい構造</article>
+          <article class="card">実務に近いUI</article>
+          <article class="card">素のJavaScriptで実装</article>
+        </div>
+      </div>
+    </section>
+
+    <section id="voice" class="content-section">
+      <div class="container">
+        <h2>お客様の声</h2>
+        <p>レスポンシブで確認しやすいように、スマホ幅でメニューの挙動を確認してください。</p>
+      </div>
+    </section>
+
+    <section id="contact" class="content-section alt-bg">
+      <div class="container">
+        <h2>お問い合わせ</h2>
+        <p>最後のセクションまで自然に移動できる構成にしています。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

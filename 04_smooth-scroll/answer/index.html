@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 Smooth Scroll</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Smooth Scroll</div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#overview" class="scroll-link">概要</a></li>
+          <li><a href="#feature" class="scroll-link">特長</a></li>
+          <li><a href="#flow" class="scroll-link">導入の流れ</a></li>
+          <li><a href="#contact" class="scroll-link">お問い合わせ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">JavaScript Exercise 04</p>
+        <h1>スムーススクロールを実装しよう</h1>
+        <p>固定ヘッダーを考慮しながら、クリックしたセクションまで滑らかに移動する演習です。</p>
+        <a href="#contact" class="hero-button scroll-link">お問い合わせへ移動</a>
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="container">
+        <h2>概要</h2>
+        <p>ファーストビューから各セクションへ自然につながる導線を作ります。</p>
+      </div>
+    </section>
+
+    <section id="feature" class="section alt-bg">
+      <div class="container">
+        <h2>特長</h2>
+        <p>固定ヘッダーがある場合は、見出しが隠れないように位置を調整します。</p>
+      </div>
+    </section>
+
+    <section id="flow" class="section">
+      <div class="container">
+        <h2>導入の流れ</h2>
+        <p>適切な位置で止まると、ユーザーが内容を読みやすくなります。</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt-bg">
+      <div class="container">
+        <h2>お問い合わせ</h2>
+        <p>最後のCTAまでスムーズに移動できることを確認してください。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

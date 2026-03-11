@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 Tabs</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="tabs-section">
+    <div class="container">
+      <p class="eyebrow">JavaScript Exercise 02</p>
+      <h1>タブ切り替えを実装しよう</h1>
+      <p class="lead">クリックしたタブに対応するコンテンツだけを表示する、LPでよくある情報切り替えUIです。</p>
+
+      <div class="tabs" role="tablist" aria-label="プラン一覧">
+        <button class="tab-button is-active" data-tab="basic">ベーシック</button>
+        <button class="tab-button" data-tab="standard">スタンダード</button>
+        <button class="tab-button" data-tab="premium">プレミアム</button>
+      </div>
+
+      <div class="tab-panels">
+        <section class="tab-panel is-active" id="basic">
+          <h2>ベーシックプラン</h2>
+          <p>必要最低限の構成で、まずはLPを公開したい方向けのプランです。</p>
+        </section>
+        <section class="tab-panel" id="standard">
+          <h2>スタンダードプラン</h2>
+          <p>導線設計や改善提案まで含めた、バランスの良い人気プランです。</p>
+        </section>
+        <section class="tab-panel" id="premium">
+          <h2>プレミアムプラン</h2>
+          <p>分析・改善運用も含めてしっかり成果につなげたい方向けのプランです。</p>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03 Accordion</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="faq-section">
+    <div class="container">
+      <p class="eyebrow">JavaScript Exercise 03</p>
+      <h1>FAQアコーディオンを実装しよう</h1>
+      <p class="lead">質問を押すと回答が開閉する、LPでよく使うFAQの定番UIです。</p>
+
+      <div class="accordion-list">
+        <article class="accordion-item">
+          <button class="accordion-question" aria-expanded="false">
+            受講はオンラインだけですか？
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-answer">
+            <p>はい。すべてオンラインで完結するため、全国どこからでも受講できます。</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <button class="accordion-question" aria-expanded="false">
+            初心者でも大丈夫ですか？
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-answer">
+            <p>大丈夫です。基礎から段階的に進めるため、未経験からでも取り組めます。</p>
+          </div>
+        </article>
+
+        <article class="accordion-item">
+          <button class="accordion-question" aria-expanded="false">
+            どれくらいの学習期間が必要ですか？
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-answer">
+            <p>目安は2〜3か月です。週ごとの学習量に応じて柔軟に進められます。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>

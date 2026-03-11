@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>07 Slider</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="slider-section">
+    <div class="container">
+      <p class="eyebrow">JavaScript Exercise 07</p>
+      <h1>スライダーを実装しよう</h1>
+      <p class="lead">前へ・次へボタンでカードを1枚ずつ切り替える、シンプルなカルーセル演習です。</p>
+
+      <div class="slider">
+        <div class="slider-track">
+          <article class="slide">
+            <span class="slide-number">01</span>
+            <h2>導線設計</h2>
+            <p>ユーザーが迷わずCTAへ進める構成を考えます。</p>
+          </article>
+          <article class="slide">
+            <span class="slide-number">02</span>
+            <h2>コピー改善</h2>
+            <p>訴求ポイントを整理し、必要な情報を順序立てて見せます。</p>
+          </article>
+          <article class="slide">
+            <span class="slide-number">03</span>
+            <h2>CV導線の最適化</h2>
+            <p>離脱しやすい箇所を見直し、CTAの到達率を高めます。</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="control-button prev-button">前へ</button>
+        <button class="control-button next-button">次へ</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>06 Modal</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">JavaScript Exercise 06</p>
+        <h1>モーダルウィンドウを実装しよう</h1>
+        <p>詳細案内や特典表示など、LPでよく使うモーダルの基本構造を学ぶ演習です。</p>
+        <button class="open-modal-button">特典を見る</button>
+      </div>
+      <div class="card">
+        <h2>確認したい動作</h2>
+        <ul>
+          <li>ボタンでモーダルが開く</li>
+          <li>閉じるボタンで閉じる</li>
+          <li>背景クリックでも閉じる</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal" aria-hidden="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="close-modal-button" aria-label="閉じる">×</button>
+      <p class="badge">限定特典</p>
+      <h2 id="modal-title">今月の無料相談キャンペーン</h2>
+      <p>先着20名限定で、LP改善チェックシートと初回相談30分を無料でご案内しています。</p>
+      <a href="#" class="modal-link">申し込みページへ</a>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
